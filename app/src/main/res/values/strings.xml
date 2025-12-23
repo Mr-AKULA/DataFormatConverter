@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Data Format Converter</string>
+
+    <!-- Массив для спиннеров -->
+    <string-array name="data_formats">
+        <item>JSON</item>
+        <item>XML</item>
+        <item>YAML</item>
+        <item>CSV</item>
+    </string-array>
+</resources>
